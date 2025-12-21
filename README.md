@@ -49,7 +49,7 @@ The following sections walk through each stage of the ticket lifecycle from subm
 ### 1️⃣ Ticket Intake (End User Submission)
 
 <p>
-  <img src="ticket-intake.png" width="80%" alt="Ticket Intake"/>
+  <img src="21. Open a new ticket and fill out.png" width="80%" alt="Ticket Intake"/>
 </p>
 
 <p>

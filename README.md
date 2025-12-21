@@ -1,54 +1,113 @@
 <p align="center">
-<img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
+  <img src="https://i.imgur.com/Clzj7Xs.png" alt="osTicket logo"/>
 </p>
 
-<h1>osTicket - Ticket Lifecycle: Intake Through Resolution</h1>
-This tutorial outlines the lifecycle of a ticket from intake to resolution within the open-source help desk ticketing system osTicket.<br />
+<h1 align="center">osTicket Ticket Lifecycle</h1>
+<h2 align="center">Intake Through Resolution</h2>
 
+<h3 align="center">
+Ticket Creation | Assignment | Resolution | Closure
+</h3>
 
-<h2>Video Demonstration</h2>
+<div align="center">
 
-- ### [YouTube: How to create, work, and resolves tickets within osTicket](https://www.youtube.com)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![IIS](https://img.shields.io/badge/IIS-5E5E5E?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![osTicket](https://img.shields.io/badge/osTicket-2E86C1?style=for-the-badge)
 
-<h2>Environments and Technologies Used</h2>
+</div>
 
-- Microsoft Azure (Virtual Machines/Compute)
-- Remote Desktop
+---
+
+## 📋 Project Overview
+
+**Project Type:** Application Usage & Help Desk Workflow Demonstration  
+**Status:** Complete and fully operational  
+**Business Use Case:** Demonstrating real-world IT support ticket handling and resolution workflows  
+
+This project demonstrates how support tickets move through the full lifecycle within **osTicket**, an open-source help desk platform. The walkthrough focuses on how tickets are created by end users, managed by support staff, escalated when necessary, and resolved following standard help desk procedures.
+
+The goal of this project is to reflect **real-world IT support operations**, highlighting how ticketing systems are used daily in help desk and IT service environments.
+
+---
+
+## 🖥️ Environments & Technologies Used
+
+- Microsoft Azure (Virtual Machine)
+- Windows 11 Pro
 - Internet Information Services (IIS)
+- osTicket Help Desk System
+- Remote Desktop Protocol (RDP)
 
-<h2>Operating Systems Used </h2>
+---
 
-- Windows 10</b> (21H2)
+## 🔄 Ticket Lifecycle Stages
 
-<h2>Ticket Lifecycle Stages</h2>
+The following sections walk through each stage of the ticket lifecycle from submission to closure.
 
-- Intake
-- Assignment and Communication
-- Working the Issue
-- Resolution
-
-<h2>Lifecycle Stages</h2>
+### 1️⃣ Ticket Intake (End User Submission)
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+  <img src="ticket-intake.png" width="80%" alt="Ticket Intake"/>
 </p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+An end user submits a support request through the osTicket user portal. The ticket is automatically logged, assigned a ticket number, and categorized based on the selected issue type.
 </p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
+
+---
+
+### 2️⃣ Assignment & Communication
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+  <img src="ticket-assignment.png" width="80%" alt="Ticket Assignment"/>
 </p>
+
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+The ticket appears in the staff control panel, where it is reviewed and assigned to the appropriate department or agent. Communication with the end user begins through internal notes and ticket replies.
 </p>
-<br />
+
+---
+
+### 3️⃣ Working the Issue
+
+<p>
+  <img src="ticket-in-progress.png" width="80%" alt="Ticket In Progress"/>
+</p>
+
+<p>
+The assigned agent investigates the issue, updates the ticket status, and documents troubleshooting steps. Priority, SLA, and escalation options can be adjusted as needed.
+</p>
+
+---
+
+### 4️⃣ Resolution & Closure
+
+<p>
+  <img src="ticket-resolution.png" width="80%" alt="Ticket Resolution"/>
+</p>
+
+<p>
+Once the issue is resolved, the agent provides a final response and closes the ticket. The ticket remains archived for reporting, auditing, and knowledge base reference.
+</p>
+
+---
+
+## 🧠 Skills Demonstrated
+
+- Help desk ticket lifecycle management
+- End-user support request handling
+- Ticket prioritization and assignment
+- Professional communication within ticketing systems
+- Documentation and resolution tracking
+- Familiarity with IT service management workflows
+
+---
+
+## ✅ Outcome
+
+This project successfully demonstrates the full lifecycle of an IT support ticket using osTicket. It highlights how ticketing systems are used in real-world help desk environments to manage requests efficiently, maintain clear communication, and ensure timely resolution.
+
+This implementation serves as a **portfolio-ready example** of practical help desk experience and IT support operations.
+

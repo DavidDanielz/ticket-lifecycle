@@ -70,7 +70,7 @@ The ticket appears in the staff control panel, where it is reviewed and assigned
 
 ---
 
-### 3️⃣ Working the Issue
+### 3️⃣ Working the Issue & Resolution
 
 <p>
   <img src="7. Jane responses.png" width="80%" alt="Ticket In Progress"/>
@@ -82,7 +82,7 @@ The assigned agent investigates the issue, updates the ticket status, and docume
 
 ---
 
-### 4️⃣ Resolution & Closure
+### 4️⃣ Close & Resolve Ticket
 
 <p>
   <img src="10. Closing Ticket .png" width="80%" alt="Ticket Resolution"/>

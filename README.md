@@ -61,7 +61,7 @@ An end user submits a support request through the osTicket user portal. The tick
 ### 2️⃣ Assignment & Communication
 
 <p>
-  <img src="ticket-assignment.png" width="80%" alt="Ticket Assignment"/>
+  <img src="6. Updated Ticket .png" width="80%" alt="Ticket Assignment"/>
 </p>
 
 <p>
@@ -73,7 +73,7 @@ The ticket appears in the staff control panel, where it is reviewed and assigned
 ### 3️⃣ Working the Issue
 
 <p>
-  <img src="ticket-in-progress.png" width="80%" alt="Ticket In Progress"/>
+  <img src="7. Jane responses.png" width="80%" alt="Ticket In Progress"/>
 </p>
 
 <p>
@@ -85,7 +85,11 @@ The assigned agent investigates the issue, updates the ticket status, and docume
 ### 4️⃣ Resolution & Closure
 
 <p>
-  <img src="ticket-resolution.png" width="80%" alt="Ticket Resolution"/>
+  <img src="10. Closing Ticket .png" width="80%" alt="Ticket Resolution"/>
+</p>
+
+<p>
+  <img src="11. Resolved Ticket.png" width="80%" alt="Ticket Resolution"/>
 </p>
 
 <p>
